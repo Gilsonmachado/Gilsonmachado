@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gilsonmachadomonteiro)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gilson.machado.monteiro@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gilsonmm6)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gilsonmachado)
 
 </div>
 
@@ -68,14 +68,15 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [🏦 Risco de Crédito — Cox e IFRS 9](https://github.com/gilsonmm6/credit-risk-survival-ifrs9) | Análise de sobrevivência em 716 companhias abertas da CVM. AUC 0,972 fora da amostra sob corte temporal estrito | lifelines · scikit-learn · Python |
-| [🚦 Segurança Viária — PRF Pará](https://github.com/gilsonmm6/analise-acidentes-prf-para) | Regressão ordinal e GLMM com ICC de 14% entre rodovias. XGBoost calibrado por Platt Scaling, AUC 0,73 em validação temporal | statsmodels · XGBoost · SHAP |
-| [🎯 Inferência Bayesiana — A/B Marketing](https://github.com/gilsonmm6/bayesian-ab-marketing) | ROPE, Bayes Factor e parada adaptativa. Decisão com 15k observações contra 588k do desenho frequentista | PyMC · ArviZ · Python |
-| [📊 TRI — Calibração Bayesiana](https://github.com/gilsonmm6/tri-irt-bayesian) | Rasch (1PL) vs 2PL em 239 respondentes e 60 itens. Δelpd 86,97 no LOO; multidimensionalidade via PCA e Yen's Q3 | PyMC · ArviZ · Python |
-| [⚖️ Fairness no COMPAS](https://github.com/gilsonmm6/compas-fairness-analysis) | Viés racial em algoritmo judicial. Equalized Odds, Paridade Demográfica | SciPy · seaborn · Python |
-| [🎮 Dilema do Prisioneiro — RL Multiagente](https://github.com/gilsonmm6/iterated-prisoners-dilemma-marl) | Q-Learning multiagente em 5 experimentos fatoriais, n=30 sementes. Kruskal-Wallis com correção de Bonferroni | NumPy · SciPy · Python |
-| [🚗 Previsão TSLA com LSTM](https://github.com/gilsonmm6/tesla-lstm-forecast) | Previsão de 30 dias, MAPE 4.94%, sem data leakage | TensorFlow · Keras · Python |
-| [📊 Teste A/B Frequentista](https://github.com/gilsonmm6/ab-testing-frequentist) | t-test, Cohen's d, taxa de conversão, ROI, CPC | SciPy · pandas · Python |
+| [🏦 Risco de Crédito — Cox e IFRS 9](https://github.com/Gilsonmachado/credit-risk-survival-ifrs9) | Análise de sobrevivência em 716 companhias abertas da CVM, com corte temporal estrito (treino 2011–2017, teste 2018–2024). AUC de teste 0,934 (Stage 2) e 0,972 (Stage 3) contra 0,902 e 0,929 da linha de base de persistência | lifelines · scikit-learn · Python |
+| [🏗️ Engenharia de Dados — Frequência Escolar](https://github.com/Gilsonmachado/desafio-engenharia-dados-motriz) | Pipeline que integra 3 fontes (PostgreSQL, NDJSON, CSV) no BigQuery em camadas, com regras de negócio, relatório de qualidade, 63 testes e conferência BigQuery × local linha a linha | Python · BigQuery · SQL · DuckDB · pytest |
+| [🚦 Segurança Viária — PRF Pará](https://github.com/Gilsonmachado/analise-acidentes-prf-para) | Regressão ordinal e GLMM com ICC de 14% entre rodovias. XGBoost calibrado por Platt Scaling, AUC 0,73 em validação temporal | statsmodels · XGBoost · SHAP |
+| [🎯 Inferência Bayesiana — A/B Marketing](https://github.com/Gilsonmachado/bayesian-ab-marketing) | ROPE, Bayes Factor e parada adaptativa. Decisão com 15k observações contra 588k do desenho frequentista | PyMC · ArviZ · Python |
+| [📊 TRI — Calibração Bayesiana](https://github.com/Gilsonmachado/tri-irt-bayesian) | Rasch (1PL) vs 2PL em 239 respondentes e 60 itens. Δelpd 86,97 no LOO; multidimensionalidade via PCA e Yen's Q3 | PyMC · ArviZ · Python |
+| [⚖️ Fairness no COMPAS](https://github.com/Gilsonmachado/compas-fairness-analysis) | Viés racial em algoritmo judicial. Equalized Odds, Paridade Demográfica | SciPy · seaborn · Python |
+| [🎮 Dilema do Prisioneiro — RL Multiagente](https://github.com/Gilsonmachado/iterated-prisoners-dilemma-marl) | Q-Learning multiagente em 5 experimentos fatoriais, n=30 sementes. Kruskal-Wallis com correção de Bonferroni | NumPy · SciPy · Python |
+| [🚗 Previsão TSLA com LSTM](https://github.com/Gilsonmachado/tesla-lstm-forecast) | Previsão de 30 dias, MAPE 4.94%, sem data leakage | TensorFlow · Keras · Python |
+| [📊 Teste A/B Frequentista](https://github.com/Gilsonmachado/ab-testing-frequentist) | t-test, Cohen's d, taxa de conversão, ROI, CPC | SciPy · pandas · Python |
 
 ---
 
@@ -83,8 +84,8 @@
 
 <div align="center">
 
-![Gilson's GitHub Stats](https://github-readme-stats.vercel.app/api?username=gilsonmm6&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gilsonmm6&layout=compact&theme=tokyonight&hide_border=true)
+![Gilson's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gilsonmachado&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gilsonmachado&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
