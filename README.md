@@ -68,6 +68,7 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [🏗️ Lakehouse CVM no Azure Databricks](https://github.com/Gilsonmachado/cvm-lakehouse-databricks) | Pipeline de ponta a ponta sobre dados abertos da CVM: 14,8 milhões de linhas ingeridas, em camadas bronze, prata e ouro conferidas com os arquivos de origem. Histórico de mudanças (CDC), regras de qualidade, infraestrutura como código e testes no CI. Alimenta o modelo de risco de crédito | Databricks · PySpark · Unity Catalog · GitHub Actions |
 | [🏦 Risco de Crédito — Cox e IFRS 9](https://github.com/Gilsonmachado/credit-risk-survival-ifrs9) | Análise de sobrevivência em 725 companhias abertas da CVM, com corte temporal estrito (treino 2011–2017, teste 2018–2024). AUC de teste de 0,971 na insolvência (Stage 3), contra 0,932 da linha de base; no distress (Stage 2), 0,925 contra 0,910, sem diferença significativa | lifelines · scikit-learn · Python |
 | [🏗️ Engenharia de Dados — Frequência Escolar](https://github.com/Gilsonmachado/desafio-engenharia-dados-motriz) | Pipeline que integra 3 fontes (PostgreSQL, NDJSON, CSV) no BigQuery em camadas, com regras de negócio, relatório de qualidade, 63 testes e conferência BigQuery × local linha a linha | Python · BigQuery · SQL · DuckDB · pytest |
 | [🚦 Segurança Viária — PRF Pará](https://github.com/Gilsonmachado/analise-acidentes-prf-para) | Regressão ordinal e GLMM com ICC de 14% entre rodovias. XGBoost calibrado por Platt Scaling, AUC 0,73 em validação temporal | statsmodels · XGBoost · SHAP |
