@@ -2,7 +2,7 @@
 
 # Olá, sou Gilson Machado 👋
 
-### Cientista de Dados & Analista de Business Intelligence
+### Cientista de Dados & Engenheiro de Dados
 
 *Brasil*
 
@@ -16,7 +16,7 @@
 
 ## Sobre mim
 
-- 🏢 Analista de BI na **Controladoria do Grupo Mônaco** — dashboards estratégicos, ETL/ELT e Data Warehouse em Power BI + Python + SQL + Oracle
+- 🏢 Mais de 4 anos com dados. Até novembro de 2026, Analista de BI na **Controladoria do Grupo Mônaco**: dashboards estratégicos, ETL/ELT e Data Warehouse em Power BI + Python + SQL + Oracle
 - 🎓 Especialista em **Estatística para Ciência de Dados** — PUC Minas (2026)
 - 🎓 Tecnólogo em **Ciência de Dados** — Centro Universitário FAVIP Wyden (2025)
 - 📊 Reduzi o ciclo de fechamento gerencial de **5 para 2 dias úteis** com dashboards integrados em Power BI
