@@ -68,7 +68,7 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [🏦 Risco de Crédito — Cox e IFRS 9](https://github.com/Gilsonmachado/credit-risk-survival-ifrs9) | Análise de sobrevivência em 716 companhias abertas da CVM, com corte temporal estrito (treino 2011–2017, teste 2018–2024). AUC de teste 0,934 (Stage 2) e 0,972 (Stage 3) contra 0,902 e 0,929 da linha de base de persistência | lifelines · scikit-learn · Python |
+| [🏦 Risco de Crédito — Cox e IFRS 9](https://github.com/Gilsonmachado/credit-risk-survival-ifrs9) | Análise de sobrevivência em 725 companhias abertas da CVM, com corte temporal estrito (treino 2011–2017, teste 2018–2024). AUC de teste de 0,971 na insolvência (Stage 3), contra 0,932 da linha de base; no distress (Stage 2), 0,925 contra 0,910, sem diferença significativa | lifelines · scikit-learn · Python |
 | [🏗️ Engenharia de Dados — Frequência Escolar](https://github.com/Gilsonmachado/desafio-engenharia-dados-motriz) | Pipeline que integra 3 fontes (PostgreSQL, NDJSON, CSV) no BigQuery em camadas, com regras de negócio, relatório de qualidade, 63 testes e conferência BigQuery × local linha a linha | Python · BigQuery · SQL · DuckDB · pytest |
 | [🚦 Segurança Viária — PRF Pará](https://github.com/Gilsonmachado/analise-acidentes-prf-para) | Regressão ordinal e GLMM com ICC de 14% entre rodovias. XGBoost calibrado por Platt Scaling, AUC 0,73 em validação temporal | statsmodels · XGBoost · SHAP |
 | [🎯 Inferência Bayesiana — A/B Marketing](https://github.com/Gilsonmachado/bayesian-ab-marketing) | ROPE, Bayes Factor e parada adaptativa. Decisão com 15k observações contra 588k do desenho frequentista | PyMC · ArviZ · Python |
